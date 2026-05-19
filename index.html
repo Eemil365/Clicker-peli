@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pallo Klikkaaja</title>
+  <link rel="stylesheet" href="tyyli.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Pallo Klikkaaja</h1>
+    <div class="points">
+      Palloja: <span id="points">0</span>
+    </div>
+    <div class="stats">
+      Pallon arvo: <span id="clickValue">1</span> |
+      Passiivinen tulo: <span id="passiveIncome">0</span>/s
+    </div>
+    <div class="clicker" id="redBall"></div>
+    <div class="upgrades">
+      <div class="upgrade">
+        <h3>Parempi pallo</h3>
+        <p>+1 palloa arvoon</p>
+        <p>Hinta: 10</p>
+        <button onclick="buyUpgrade(10, 1, 'click')">Osta</button>
+      </div>
+      <div class="upgrade">
+        <h3>Pallo farmi</h3>
+        <p>+5 palloa passiivisesti</p>
+        <p>Hinta: 50</p>
+        <button onclick="buyUpgrade(50, 5, 'passive')">Osta</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="koodi.js"></script>
+</body>
+</html>

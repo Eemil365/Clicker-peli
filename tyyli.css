@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f0f0f0;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #d32f2f;
+}
+
+.points {
+  font-size: 1.5em;
+  margin: 10px 0;
+}
+
+.points span {
+  font-weight: bold;
+}
+
+.stats {
+  margin: 10px 0;
+}
+
+.clicker {
+  width: 100px;
+  height: 100px;
+  background-color: #d32f2f;
+  border-radius: 50%;
+  margin: 20px auto;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.1s;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.clicker:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.clicker:active {
+  transform: scale(0.95);
+}
+
+.upgrades {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.upgrade {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  width: 200px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.upgrade.disabled {
+  opacity: 0.7;
+}
+
+.upgrade button {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.upgrade button:hover {
+  background-color: #b71c1c;
+}
+
+.upgrade button:disabled {
+  background-color: #a0a0a0;
+  cursor: not-allowed;
+}
